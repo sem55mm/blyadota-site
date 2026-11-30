@@ -1,0 +1,36 @@
+# robots.txt — blyadota.com
+# Сайт — одна страница-визитка. Индексация разрешена полностью.
+
+User-agent: *
+Allow: /
+
+# --- AI-краулеры -------------------------------------------------------
+# Обучение на контенте запрещено, обычный поиск — разрешён.
+# Не нужно — удали весь блок ниже.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+# --- Sitemap -----------------------------------------------------------
+# Файла sitemap.xml пока нет. Появится — раскомментируй строку:
+# Sitemap: https://blyadota.com/sitemap.xml
