@@ -618,7 +618,7 @@
     </section>
 
     <footer>
-      <span>© 2026 blyadota.com</span>
+      <span>© <span id="year">2026</span> blyadota.com</span>
     </footer>
   </main>
 
@@ -768,6 +768,11 @@
     setInterval(() => {
       document.title = titles[ti++ % titles.length];
     }, 3000);
+
+    /* =========================================
+       4. ГОД В ФУТЕРЕ (всегда текущий)
+       ========================================= */
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 </body>
 </html>
