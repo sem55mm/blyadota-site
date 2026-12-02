@@ -32,5 +32,4 @@ User-agent: Amazonbot
 Disallow: /
 
 # --- Sitemap -----------------------------------------------------------
-# Файла sitemap.xml пока нет. Появится — раскомментируй строку:
-# Sitemap: https://blyadota.com/sitemap.xml
+Sitemap: https://blyadota.com/sitemap.xml
