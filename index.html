@@ -573,6 +573,8 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
       animation-duration: .01ms !important;
+      /* без этого infinite-анимация на .01ms не останавливается, а стробит */
+      animation-iteration-count: 1 !important;
       transition-duration: .01ms !important;
     }
   }
